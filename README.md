@@ -76,7 +76,7 @@ full_stack/         # building the whole thing, not just one layer
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff41)]([https://linkedin.com/in/your-handle](https://www.linkedin.com/in/kishore-kanna-g-0722aa336/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff41)]([(https://www.linkedin.com/in/kishore-kanna-g-0722aa336/)])
 [![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff41)](mailto:kishore.kanna.g64@gmail.com)
 
 </div>
